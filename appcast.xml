@@ -34,5 +34,13 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.3/Claude-Desktop-Twins-Premium-1.0.3.dmg" type="application/x-apple-diskimage" sparkle:edSignature="LO30eHMyyJrOqG9x0DAmUUoWrfKhi6EY4ifpzF6iAOUZl7k69op1faczLHGhR/3K+tREb1PVXrL9TdMI1OVmAQ==" length="7727354"/>
     </item>
+    <item>
+      <title>Version 1.0.4</title>
+      <pubDate>Sun, 29 Nov 2026 08:51:50 +0000</pubDate>
+      <sparkle:version>1.0.4</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.4/Claude-Desktop-Twins-Premium-1.0.4.dmg" type="application/x-apple-diskimage" sparkle:edSignature="GAszNsXpm0fbFueKyxa0C3ws4UWk6O59S5IGp9ClwbMJazVra3ijfAF2yuqHQpBcUIqynKF1kLumTWaiHyK1BA==" length="7735015"/>
+    </item>
   </channel>
 </rss>
