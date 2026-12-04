@@ -98,5 +98,23 @@
 ]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.1.0/Claude-Desktop-Twins-Premium-1.1.0.dmg" type="application/x-apple-diskimage" sparkle:edSignature="yu9D+dbnmIjPZLxEjWlQAbFYTUGMzcoGUvDjedJysGNOA39cWCagsqp/ABRR6qRiLHlwytuP9SwTo7bjy/xxCA==" length="7930954"/>
     </item>
+    <item>
+      <title>Version 1.2.0</title>
+      <pubDate>Fri, 04 Dec 2026 09:39:39 +0000</pubDate>
+      <sparkle:version>1.2.0</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Copy Claude Code sessions one at a time, and see what a copy will do before it runs.</p>
+<ul>
+<li>The Sessions tab lists every session with its title, folder, last activity, turns and model. Search it, or sort it by last active or by folder.</li>
+<li>As you choose, a dry run shows how many sessions will be copied, which the other account already has and which have no transcript. Copy runs exactly that plan.</li>
+<li>Sessions the other account already has are marked and never copied twice, and its session list is backed up before each copy.</li>
+<li>After a copy, restart the other account from the app. If a Claude Code session is running there, you are asked first.</li>
+<li>After an update, the menu shows what is new, with a link to these notes.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.2.0/Claude-Desktop-Twins-Premium-1.2.0.dmg" type="application/x-apple-diskimage" sparkle:edSignature="2x3DjoN9L0RiZIfqQVFhSrmNb9FVH1TnbPqAcPv06cQdW2Sc4J3hHYrfR/svHfxv4Rm8jJaBSwy8W9993+F7DA==" length="8412958"/>
+    </item>
   </channel>
 </rss>
