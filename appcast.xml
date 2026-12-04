@@ -8,6 +8,17 @@
       <sparkle:version>1.0.0</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>First release of Claude Desktop Twins Premium.</p>
+<ul>
+<li>Run several Claude Desktop accounts side by side from the menu bar; ⌥1–⌥9 open or focus an account.</li>
+<li>Update every account in one click when Claude updates, asking first when a Claude Code session is running.</li>
+<li>Plan limits (5-hour and weekly) for every account, and Claude Code usage on this Mac.</li>
+<li>Copy Claude Code sessions between accounts, with a dry run and a backup.</li>
+</ul>
+<p>5-day free trial, no key needed. Buy a key at https://claudedesktoptwins.com/. The app is not signed by Apple: open it once via System Settings → Privacy &amp; Security → Open Anyway (guide: https://claudedesktoptwins.com/first-open/).</p>
+<p>Independent app, not affiliated with Anthropic. Claude is a trademark of Anthropic, PBC.</p>
+]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.0/Claude-Desktop-Twins-Premium-1.0.0.dmg" type="application/x-apple-diskimage" sparkle:edSignature="Dw9PD/5vzRL2XMANKL2uw2hPAXcmHdHNjtGcuyL8efWsJuZkI46pypiMroVgecEF/gl+V/XpBaOhRKpCR6eGCw==" length="7609706"/>
     </item>
     <item>
@@ -16,6 +27,9 @@
       <sparkle:version>1.0.1</sparkle:version>
       <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>After the 5-day trial without a key the whole app locks until a license is entered (window, menu, shortcuts, open at login, migration). Reinstalling the app no longer restarts the trial.</p>
+]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.1/Claude-Desktop-Twins-Premium-1.0.1.dmg" type="application/x-apple-diskimage" sparkle:edSignature="dU8gK5Dsbrj7wPkjJ+2BTfTb+B5UD2LKuqw/7OopXYmpXRXudc7a91tpfz66Rn88WFKlb/tboyGnbLWCVqL8Aw==" length="7709393"/>
     </item>
     <item>
@@ -24,6 +38,9 @@
       <sparkle:version>1.0.2</sparkle:version>
       <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Notification banners now show an account's new Dock colour after you change it (bundles cdt v0.3.2).</p>
+]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.2/Claude-Desktop-Twins-Premium-1.0.2.dmg" type="application/x-apple-diskimage" sparkle:edSignature="AHfEqVryiEmZAemaxRK2z5aCJNTUU/P1Rh4E+i08/k7urkzFCkYE1o21zEcwMMjYEVKBKa/bYCW96QN7Q5AODA==" length="7709866"/>
     </item>
     <item>
@@ -32,6 +49,9 @@
       <sparkle:version>1.0.3</sparkle:version>
       <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>In-app Buy button applies the Black Friday code (BLACKFRIDAY, $4.99 instead of $9.99) until 3 December 2026 17:00 UTC; the License screen shows the same price on the button and in its text, and both switch back to $9.99 at the end.</p>
+]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.3/Claude-Desktop-Twins-Premium-1.0.3.dmg" type="application/x-apple-diskimage" sparkle:edSignature="LO30eHMyyJrOqG9x0DAmUUoWrfKhi6EY4ifpzF6iAOUZl7k69op1faczLHGhR/3K+tREb1PVXrL9TdMI1OVmAQ==" length="7727354"/>
     </item>
     <item>
@@ -40,6 +60,9 @@
       <sparkle:version>1.0.4</sparkle:version>
       <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Bundles cdt v0.3.3: clones can be signed with your own code-signing certificate named <code>Claude Desktop Twins Signing</code>, so Accessibility and Screen Recording grants (computer use) keep applying after Update all or a rebuild. Without one, clones are signed ad hoc as before.</p>
+]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.4/Claude-Desktop-Twins-Premium-1.0.4.dmg" type="application/x-apple-diskimage" sparkle:edSignature="GAszNsXpm0fbFueKyxa0C3ws4UWk6O59S5IGp9ClwbMJazVra3ijfAF2yuqHQpBcUIqynKF1kLumTWaiHyK1BA==" length="7735015"/>
     </item>
     <item>
@@ -48,6 +71,9 @@
       <sparkle:version>1.0.5</sparkle:version>
       <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Bundles cdt v0.3.4: the signing certificate is found by hash and expired ones are skipped, so an expired or duplicated <code>Claude Desktop Twins Signing</code> certificate no longer breaks Update all or a rebuild.</p>
+]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.5/Claude-Desktop-Twins-Premium-1.0.5.dmg" type="application/x-apple-diskimage" sparkle:edSignature="QNIw1V13wgHe/cLg+PjlLacSfj7Yz7REmIqu2mnbpT9NaeCYlqJtojDE7CA/PLO2XHOuV1AnzDRoESyT37S/DA==" length="7735799"/>
     </item>
     <item>
@@ -56,6 +82,9 @@
       <sparkle:version>1.0.6</sparkle:version>
       <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Bundles cdt v0.3.5: an account whose icon cannot be read no longer fails <code>Add</code> with "icon file missing" (macOS versions where <code>plutil</code> prints errors on stdout), and an interrupted update setting is repaired on the next rebuild.</p>
+]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.0.6/Claude-Desktop-Twins-Premium-1.0.6.dmg" type="application/x-apple-diskimage" sparkle:edSignature="lckmAnoTmyL1sK4WrhOum4UN38WEZRB4/KxSdJzLtIGMnFuBxyq0J6owNsw02PUoYt0SdD4uTISvRztY6B2eAw==" length="7443226"/>
     </item>
     <item>
@@ -64,6 +93,9 @@
       <sparkle:version>1.1.0</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Each account can have its own Claude Code (Settings of the account: Separate Claude Code), so sessions, settings and sign-in stay apart. A new account can start from the current Claude's data. Accounts update themselves after Claude updates (on by default; an account with a running Claude Code session is left for you). Option-Space opens a quick switcher with each account's limits left. Opening a second copy of the app now hands over to the one already running. Bundles cdt v0.4.0.</p>
+]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.1.0/Claude-Desktop-Twins-Premium-1.1.0.dmg" type="application/x-apple-diskimage" sparkle:edSignature="yu9D+dbnmIjPZLxEjWlQAbFYTUGMzcoGUvDjedJysGNOA39cWCagsqp/ABRR6qRiLHlwytuP9SwTo7bjy/xxCA==" length="7930954"/>
     </item>
   </channel>
