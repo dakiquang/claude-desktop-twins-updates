@@ -116,5 +116,21 @@
 ]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.2.0/Claude-Desktop-Twins-Premium-1.2.0.dmg" type="application/x-apple-diskimage" sparkle:edSignature="2x3DjoN9L0RiZIfqQVFhSrmNb9FVH1TnbPqAcPv06cQdW2Sc4J3hHYrfR/svHfxv4Rm8jJaBSwy8W9993+F7DA==" length="8412958"/>
     </item>
+    <item>
+      <title>Version 1.2.1</title>
+      <pubDate>Mon, 14 Dec 2026 13:13:07 +0000</pubDate>
+      <sparkle:version>1.2.1</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>The License screen now says where your key is after you buy.</p>
+<ul>
+<li>Your key is in your Polar customer portal: sign in with the email you used at checkout. An <strong>Open customer portal</strong> button takes you there, and it is also where you free a Mac.</li>
+<li>The Buy button tells Polar that the purchase started in the app and whether the trial had ended, so sales from the app and the website can be told apart. Nothing else about you or your Mac is sent.</li>
+<li>Opening a second copy of the app now hands over to the running one before it reads anything, so it can no longer touch your license or trial on its way out.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.2.1/Claude-Desktop-Twins-Premium-1.2.1.dmg" type="application/x-apple-diskimage" sparkle:edSignature="hrAiuoMqSMDyqIAK0RadoynXo3dWwaiKnnjba+G9iX4AJVeDH2UlKF8XQAtrwAtAS+SxVuILOWeDIvsdqENACw==" length="8078156"/>
+    </item>
   </channel>
 </rss>
