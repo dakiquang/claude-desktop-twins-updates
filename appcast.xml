@@ -148,5 +148,25 @@
 ]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.2.2/Claude-Desktop-Twins-Premium-1.2.2.dmg" type="application/x-apple-diskimage" sparkle:edSignature="a2T7Vz8L96fFf1GzIGN+JgCx1M9lzhL5QTEKy19oB47vBEHaWiKCsTLPAUPnnZH5n448v+QA4sk0kBtXBQDPBQ==" length="8473745"/>
     </item>
+    <item>
+      <title>Version 1.2.3</title>
+      <pubDate>Wed, 16 Dec 2026 23:49:15 +0000</pubDate>
+      <sparkle:version>1.2.3</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>## 1.2.3</p>
+<p>Trial-ended buy flow.</p>
+<ul>
+<li>The Buy button now disables for 5 seconds after a click and shows "Opening checkout in your browser…", so a burst of clicks cannot create duplicate checkout sessions.</li>
+<li>When the browser cannot open, the screen shows the checkout link and a "Copy link" button.</li>
+<li>The trial-ended screen says "Your trial has ended" with price, Macs, refund and key-delivery lines on separate lines. The Buy button's label is "Buy license".</li>
+<li>The license key field is hidden by default when the trial has ended. "Already bought? Enter license key" reveals it inline, without opening a second screen.</li>
+<li>The checkout link goes through claudedesktoptwins.com/buy/?from=&lt;campaign&gt; (forwarding to Polar with UTM tags). When the site page is unreachable, the direct Polar link is the fallback.</li>
+<li>The customer portal button and the daily trial countdown from 1.2.2 are preserved.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.2.3/Claude-Desktop-Twins-Premium-1.2.3.dmg" type="application/x-apple-diskimage" sparkle:edSignature="0Q0P/cx4gv3SsoKYRYwywKwwq7/Ipaovd5iw2VKkKrxPNCmWBPvd+Fs9sK6ZPp+rF2OYbq+SFiaUVjmD0uZ6BA==" length="8472726"/>
+    </item>
   </channel>
 </rss>
