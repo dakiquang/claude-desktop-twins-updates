@@ -198,5 +198,25 @@
 ]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.2.5/Claude-Desktop-Twins-Premium-1.2.5.dmg" type="application/x-apple-diskimage" sparkle:edSignature="4HxU6oJJPbIWvXQS934EqvOJdn5z27GVcR1Exn23AdXOYOEVbY+nA6O/JDpq0nX/0UP6y3gTByMuFoXeCGTGCA==" length="8548719"/>
     </item>
+    <item>
+      <title>Version 1.3.0</title>
+      <pubDate>Sat, 26 Dec 2026 05:55:21 +0000</pubDate>
+      <sparkle:version>1.3.0</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This version changes what happens after the free trial, for people who start the trial from this version on.</p>
+<ul>
+<li><strong>New trials:</strong> when the 5 days end without a license key, the accounts you added with this app stop opening until you enter one. Nothing is deleted, and they open again as soon as the key is in.</li>
+<li><strong>If you started your trial on an earlier version</strong>, your accounts keep opening from the Dock, as before.</li>
+<li><strong>If you have a license</strong>, nothing changes. Your accounts keep opening, also when your Mac is offline for a long time.</li>
+<li>Accounts you made with the free <code>cdt</code> command line, also ones you moved into this app, are never locked.</li>
+<li>The app now tells you when the trial is about to end: a notification a day before, one at the end and one three days later. Click one, or its <strong>Buy license</strong> button, to go straight to the License screen. They stop once you enter a key. The first one also says how many accounts you run and how often you switched by shortcut; that is counted on your Mac and sent nowhere.</li>
+<li>The License screen is simpler after the trial: one button to unlock, and a field for your key that is always there, with a <strong>Paste key</strong> button. If you came from a locked account, it opens once the key is in.</li>
+<li>The trial line in the menu has a <strong>Buy</strong> button, and turns to attention for the last two days.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.3.0/Claude-Desktop-Twins-Premium-1.3.0.dmg" type="application/x-apple-diskimage" sparkle:edSignature="dInFbyqUNnovAJj/rHlMrHNhL4fGLJOBD2uNPA4O2syB1B0bQhTpalD+N0NmtAKAUsxaXY5wEI7mTYlotj1SCQ==" length="8643496"/>
+    </item>
   </channel>
 </rss>
