@@ -218,5 +218,23 @@
 ]]></description>
       <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.3.0/Claude-Desktop-Twins-Premium-1.3.0.dmg" type="application/x-apple-diskimage" sparkle:edSignature="dInFbyqUNnovAJj/rHlMrHNhL4fGLJOBD2uNPA4O2syB1B0bQhTpalD+N0NmtAKAUsxaXY5wEI7mTYlotj1SCQ==" length="8643496"/>
     </item>
+    <item>
+      <title>Version 1.4.0</title>
+      <pubDate>Mon, 28 Dec 2026 13:24:31 +0000</pubDate>
+      <sparkle:version>1.4.0</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This version tells you when Claude Code in one of your accounts needs a new sign-in, and lets you arrange the app your way.</p>
+<ul>
+<li><strong>Sign-in alerts:</strong> when an account's sign-in is too old for Claude Code, Code sessions in that account stop working until you sign in again. The app now sends a notification that names the account; click it to open that account. The menu bar icon and the account's row show it too, until Claude Code works again. It looks for sign-in lines in the log Claude keeps on your Mac; nothing from it is saved or sent. You can turn this off in Settings under <strong>Sign-in alerts</strong>.</li>
+<li><strong>Your order:</strong> drag accounts in the Accounts tab, and the menu follows. Shortcuts stay with their accounts.</li>
+<li><strong>Your limit alerts:</strong> choose the two percentages in Settings. They start at 80% and 95%, as before.</li>
+<li><strong>Running Claude Code sessions:</strong> the menu shows how many are running. <strong>Copy…</strong> copies a session's name, or a ready request to take over its work, to paste into a session in another account. Accounts with Separate Claude Code on are not listed.</li>
+<li>Accounts made with the <code>cdt</code> command line are now recognized when the path of their data folder has accented letters.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/dakiquang/claude-desktop-twins-updates/releases/download/v1.4.0/Claude-Desktop-Twins-Premium-1.4.0.dmg" type="application/x-apple-diskimage" sparkle:edSignature="qHLbxuhdREBbYUg1EKEc+X/JNmtmly43VymPIcSOkAYg9T/51bvZ4fzJSgC6jmlTJaHhjyHL54UloVwcbKZtBA==" length="8779133"/>
+    </item>
   </channel>
 </rss>
